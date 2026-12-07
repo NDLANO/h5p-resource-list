@@ -91,11 +91,15 @@ export default class ResourceList extends H5P.EventDispatcher {
     this.listContainer.setAttribute('aria-labelledby', listContainerLabelId);
 
     this.listContainer.appendChild(createHeader(
-      this.l10n, listContainerLabelId, this.toggleResources.bind(this))
-    );
+      this.l10n,
+      listContainerLabelId,
+      this.toggleResources.bind(this)
+    ));
     this.listContainer.appendChild(createList(
-      this.contentId, this.l10n, this.params.resourceList)
-    );
+      this.contentId,
+      this.l10n,
+      this.params.resourceList
+    ));
     this.listContainer.classList.add('hidden');
 
     this.wrapper.appendChild(createBackground(this.toggleResources.bind(this)));
@@ -207,7 +211,15 @@ export default class ResourceList extends H5P.EventDispatcher {
 }
 
 ResourceList.FOCUSABLE_ELEMENTS_STRING = [
-  'a[href]', 'area[href]', 'input:not([disabled])', 'select:not([disabled])',
-  'textarea:not([disabled])', 'button:not([disabled])', 'iframe', 'object',
-  'embed', '[tabindex="0"]', '[contenteditable]'
+  'a[href]',
+  'area[href]',
+  'input:not([disabled])',
+  'select:not([disabled])',
+  'textarea:not([disabled])',
+  'button:not([disabled])',
+  'iframe',
+  'object',
+  'embed',
+  '[tabindex="0"]',
+  '[contenteditable]'
 ].join(', ');
